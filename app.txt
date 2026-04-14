@@ -1,1 +1,3 @@
 Initial project setup 
+Added login page structure 
+Added navigation menu 
