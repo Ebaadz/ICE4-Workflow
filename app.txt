@@ -1,3 +1,5 @@
 Initial project setup 
 Added login page structure 
 Added navigation menu 
+Added contact page 
+Added footer information 
